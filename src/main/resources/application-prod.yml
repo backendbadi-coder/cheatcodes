@@ -1,0 +1,9 @@
+# Loaded on top of application.yml when the 'prod' profile is active
+app:
+  greeting: Hello from PROD
+spring:
+  jpa:
+    show-sql: false
+logging:
+  level:
+    com.example.shop: info
